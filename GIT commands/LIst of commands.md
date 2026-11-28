@@ -30,6 +30,7 @@ git fetch origin
 git branch -u origin/master master
 git remote set-head origin -a
 ```
+git clone creates a brand-new local copy of a remote repository, while git fetch downloads new updates into an existing local repository without changing your active working files
 ```
 git log
 git show 02kkjdi..
